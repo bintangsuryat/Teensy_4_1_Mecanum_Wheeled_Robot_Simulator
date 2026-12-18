@@ -1,0 +1,6 @@
+{
+  "name": "Bean Electronics Lab — Mecanum 4WD Teensy 4.1 Simulator",
+  "description": "Interactive 3D 4WD Mecanum robot simulator with Teensy 4.1, BNO055 IMU, 4x BTS7960 motor drivers, JGB370 1320 CPR encoder motors, PlatformIO IDE, PID tuning, and virtual odometry mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
